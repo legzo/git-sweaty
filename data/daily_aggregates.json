@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-21T14:54:17.872365+00:00",
+  "generated_at": "2026-11-02T09:09:32.674494+00:00",
   "years": {
     "2012": {
       "Ride": {
@@ -16176,6 +16176,43 @@
           "distance": 2332.37,
           "elevation_gain": 12.0,
           "moving_time": 1457.0
+        },
+        "2026-10-26": {
+          "activity_ids": [
+            "481313467578482690"
+          ],
+          "count": 1,
+          "distance": 6764.92,
+          "elevation_gain": 360.0,
+          "moving_time": 9851.0
+        },
+        "2026-10-27": {
+          "activity_ids": [
+            "481336921054806617"
+          ],
+          "count": 1,
+          "distance": 9086.52,
+          "elevation_gain": 428.0,
+          "moving_time": 10130.0
+        },
+        "2026-10-29": {
+          "activity_ids": [
+            "481377936648208688",
+            "481381607234634029"
+          ],
+          "count": 2,
+          "distance": 6918.52,
+          "elevation_gain": 393.0,
+          "moving_time": 11031.0
+        },
+        "2026-10-30": {
+          "activity_ids": [
+            "481400810570285256"
+          ],
+          "count": 1,
+          "distance": 8620.87,
+          "elevation_gain": 513.0,
+          "moving_time": 13441.0
         }
       },
       "Ride": {
@@ -17733,12 +17770,51 @@
         },
         "2026-10-21": {
           "activity_ids": [
-            "481188145803592181"
+            "481188145803592181",
+            "481197786126123111"
+          ],
+          "count": 2,
+          "distance": 27055.04,
+          "elevation_gain": 128.0,
+          "moving_time": 5085.0
+        },
+        "2026-10-22": {
+          "activity_ids": [
+            "481211922205671628",
+            "481216016383246340",
+            "481220843924390190"
+          ],
+          "count": 3,
+          "distance": 36697.18,
+          "elevation_gain": 198.0,
+          "moving_time": 8871.0
+        },
+        "2026-10-24": {
+          "activity_ids": [
+            "481268818442747906"
           ],
           "count": 1,
-          "distance": 14542.96,
+          "distance": 32102.56,
           "elevation_gain": 90.0,
-          "moving_time": 2875.0
+          "moving_time": 4235.0
+        },
+        "2026-10-28": {
+          "activity_ids": [
+            "481354781674209781"
+          ],
+          "count": 1,
+          "distance": 53243.74,
+          "elevation_gain": 1021.0,
+          "moving_time": 10604.0
+        },
+        "2026-11-01": {
+          "activity_ids": [
+            "481452079865430222"
+          ],
+          "count": 1,
+          "distance": 52821.74,
+          "elevation_gain": 460.0,
+          "moving_time": 7675.0
         }
       },
       "RockClimbing": {
@@ -18895,6 +18971,42 @@
           "distance": 9397.65,
           "elevation_gain": 26.0,
           "moving_time": 3207.0
+        },
+        "2026-10-23": {
+          "activity_ids": [
+            "481237542757237040"
+          ],
+          "count": 1,
+          "distance": 11109.25,
+          "elevation_gain": 31.0,
+          "moving_time": 3454.0
+        },
+        "2026-10-29": {
+          "activity_ids": [
+            "481382818683846657"
+          ],
+          "count": 1,
+          "distance": 8616.31,
+          "elevation_gain": 285.0,
+          "moving_time": 3690.0
+        },
+        "2026-10-30": {
+          "activity_ids": [
+            "481406945931067496"
+          ],
+          "count": 1,
+          "distance": 9047.91,
+          "elevation_gain": 83.0,
+          "moving_time": 3385.0
+        },
+        "2026-11-02": {
+          "activity_ids": [
+            "481467903867126061"
+          ],
+          "count": 1,
+          "distance": 8112.52,
+          "elevation_gain": 9.0,
+          "moving_time": 2888.0
         }
       },
       "Swim": {
