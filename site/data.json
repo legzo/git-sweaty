@@ -38781,6 +38781,448 @@
       "type": "Run",
       "url": "https://trainingeu.coros.com/activity-detail?labelId=481467903867126061&sportType=100",
       "year": 2026
+    },
+    {
+      "date": "2026-11-02",
+      "distance": 26049.63,
+      "elevation_gain": 81.0,
+      "hour": 15,
+      "moving_time": 3377.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481476073966567427&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-03",
+      "distance": 12817.84,
+      "elevation_gain": 109.0,
+      "hour": 7,
+      "moving_time": 2702.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481490889995223142&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-03",
+      "distance": 5693.36,
+      "elevation_gain": 35.0,
+      "hour": 11,
+      "moving_time": 1067.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481494783917850926&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-03",
+      "distance": 5509.92,
+      "elevation_gain": 32.0,
+      "hour": 12,
+      "moving_time": 965.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481495376893870084&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-03",
+      "distance": 12525.61,
+      "elevation_gain": 37.0,
+      "hour": 17,
+      "moving_time": 2492.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481500226180382921&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-04",
+      "distance": 12831.4,
+      "elevation_gain": 86.0,
+      "hour": 8,
+      "moving_time": 2468.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481514697804251437&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-04",
+      "distance": 9391.8,
+      "elevation_gain": 33.0,
+      "hour": 11,
+      "moving_time": 3216.0,
+      "name": "Endurance facile \u2014 50 min",
+      "provider": "coros",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481518040092016746&sportType=100",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-04",
+      "distance": 12548.22,
+      "elevation_gain": 37.0,
+      "hour": 17,
+      "moving_time": 2293.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481523298744696933&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-05",
+      "distance": 12822.45,
+      "elevation_gain": 86.0,
+      "hour": 7,
+      "moving_time": 2446.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481537691446444033&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-05",
+      "distance": 11152.66,
+      "elevation_gain": 61.0,
+      "hour": 11,
+      "moving_time": 3297.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481541743750185060&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-05",
+      "distance": 12691.63,
+      "elevation_gain": 38.0,
+      "hour": 17,
+      "moving_time": 2330.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481546876772974699&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-06",
+      "distance": 11344.02,
+      "elevation_gain": 8.0,
+      "hour": 11,
+      "moving_time": 3604.0,
+      "name": "Seuil contr\u00f4l\u00e9 3 \u00d7 8 min \u2014 60 min",
+      "provider": "coros",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481564482112356355&sportType=100",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-07",
+      "distance": 32194.25,
+      "elevation_gain": 104.0,
+      "hour": 10,
+      "moving_time": 4253.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481586880364708448&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-08",
+      "distance": 8114.98,
+      "elevation_gain": 16.0,
+      "hour": 16,
+      "moving_time": 2743.0,
+      "name": "Bordeaux Course",
+      "provider": "coros",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481616112451092682&sportType=100",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-09",
+      "distance": 8142.49,
+      "elevation_gain": 27.0,
+      "hour": 7,
+      "moving_time": 2771.0,
+      "name": "Bordeaux Course",
+      "provider": "coros",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481630292015087621&sportType=100",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-10",
+      "distance": 13654.46,
+      "elevation_gain": 101.0,
+      "hour": 7,
+      "moving_time": 2996.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481653350354419814&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-10",
+      "distance": 11142.46,
+      "elevation_gain": 68.0,
+      "hour": 11,
+      "moving_time": 3881.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481657767457751142&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-10",
+      "distance": 12557.45,
+      "elevation_gain": 44.0,
+      "hour": 17,
+      "moving_time": 2378.0,
+      "name": "Can\u00e9jan V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481662629362827567&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-11",
+      "distance": 33651.45,
+      "elevation_gain": 60.0,
+      "hour": 17,
+      "moving_time": 4494.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481686410596745518&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-13",
+      "distance": 32158.18,
+      "elevation_gain": 104.0,
+      "hour": 11,
+      "moving_time": 4131.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481727265936277910&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-14",
+      "distance": 32229.86,
+      "elevation_gain": 83.0,
+      "hour": 15,
+      "moving_time": 4194.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481753958352715778&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-20",
+      "distance": 16083.64,
+      "elevation_gain": 26.0,
+      "hour": 16,
+      "moving_time": 2805.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481893800067760229&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-22",
+      "distance": 6120.34,
+      "elevation_gain": 35.0,
+      "hour": 13,
+      "moving_time": 4371.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481937053615948081&sportType=104",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-23",
+      "distance": 10111.14,
+      "elevation_gain": 47.0,
+      "hour": 16,
+      "moving_time": 5476.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481964348126823103&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "distance": 2027.21,
+      "elevation_gain": 2.0,
+      "hour": 7,
+      "moving_time": 1600.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=481977724265595080&sportType=104",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-25",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hour": 14,
+      "moving_time": 881.0,
+      "name": "Yoga",
+      "provider": "coros",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482007634961006592&sportType=904",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-25",
+      "distance": 4420.93,
+      "elevation_gain": 9.0,
+      "hour": 15,
+      "moving_time": 4326.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482009398581952813&sportType=104",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-25",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hour": 20,
+      "moving_time": 1246.0,
+      "name": "Yoga",
+      "provider": "coros",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482013243645132899&sportType=904",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "distance": 3097.56,
+      "elevation_gain": 10.0,
+      "hour": 11,
+      "moving_time": 2183.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482028497489920503&sportType=104",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "distance": 17065.38,
+      "elevation_gain": 19.0,
+      "hour": 15,
+      "moving_time": 2176.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482032064734986744&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hour": 20,
+      "moving_time": 1282.0,
+      "name": "Yoga",
+      "provider": "coros",
+      "subtype": "Yoga",
+      "type": "Yoga",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482036884493598921&sportType=904",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "distance": 3569.02,
+      "elevation_gain": 0.0,
+      "hour": 7,
+      "moving_time": 2647.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482047394540716335&sportType=104",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "distance": 26473.29,
+      "elevation_gain": 73.0,
+      "hour": 11,
+      "moving_time": 3496.0,
+      "name": "Bordeaux V\u00e9lo de route",
+      "provider": "coros",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482051685481480693&sportType=200",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "distance": 3075.73,
+      "elevation_gain": 17.0,
+      "hour": 11,
+      "moving_time": 2161.0,
+      "name": "Bordeaux Randonn\u00e9e",
+      "provider": "coros",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://trainingeu.coros.com/activity-detail?labelId=482074026028597650&sportType=104",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54996,6 +55438,60 @@
           "distance": 8620.87,
           "elevation_gain": 513.0,
           "moving_time": 13441.0
+        },
+        "2026-11-22": {
+          "activity_ids": [
+            "481937053615948081"
+          ],
+          "count": 1,
+          "distance": 6120.34,
+          "elevation_gain": 35.0,
+          "moving_time": 4371.0
+        },
+        "2026-11-24": {
+          "activity_ids": [
+            "481977724265595080"
+          ],
+          "count": 1,
+          "distance": 2027.21,
+          "elevation_gain": 2.0,
+          "moving_time": 1600.0
+        },
+        "2026-11-25": {
+          "activity_ids": [
+            "482009398581952813"
+          ],
+          "count": 1,
+          "distance": 4420.93,
+          "elevation_gain": 9.0,
+          "moving_time": 4326.0
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "482028497489920503"
+          ],
+          "count": 1,
+          "distance": 3097.56,
+          "elevation_gain": 10.0,
+          "moving_time": 2183.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "482047394540716335"
+          ],
+          "count": 1,
+          "distance": 3569.02,
+          "elevation_gain": 0.0,
+          "moving_time": 2647.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "482074026028597650"
+          ],
+          "count": 1,
+          "distance": 3075.73,
+          "elevation_gain": 17.0,
+          "moving_time": 2161.0
         }
       },
       "Ride": {
@@ -56598,6 +57094,131 @@
           "distance": 52821.74,
           "elevation_gain": 460.0,
           "moving_time": 7675.0
+        },
+        "2026-11-02": {
+          "activity_ids": [
+            "481476073966567427"
+          ],
+          "count": 1,
+          "distance": 26049.63,
+          "elevation_gain": 81.0,
+          "moving_time": 3377.0
+        },
+        "2026-11-03": {
+          "activity_ids": [
+            "481490889995223142",
+            "481494783917850926",
+            "481495376893870084",
+            "481500226180382921"
+          ],
+          "count": 4,
+          "distance": 36546.73,
+          "elevation_gain": 213.0,
+          "moving_time": 7226.0
+        },
+        "2026-11-04": {
+          "activity_ids": [
+            "481514697804251437",
+            "481523298744696933"
+          ],
+          "count": 2,
+          "distance": 25379.62,
+          "elevation_gain": 123.0,
+          "moving_time": 4761.0
+        },
+        "2026-11-05": {
+          "activity_ids": [
+            "481537691446444033",
+            "481541743750185060",
+            "481546876772974699"
+          ],
+          "count": 3,
+          "distance": 36666.74,
+          "elevation_gain": 185.0,
+          "moving_time": 8073.0
+        },
+        "2026-11-07": {
+          "activity_ids": [
+            "481586880364708448"
+          ],
+          "count": 1,
+          "distance": 32194.25,
+          "elevation_gain": 104.0,
+          "moving_time": 4253.0
+        },
+        "2026-11-10": {
+          "activity_ids": [
+            "481653350354419814",
+            "481657767457751142",
+            "481662629362827567"
+          ],
+          "count": 3,
+          "distance": 37354.369999999995,
+          "elevation_gain": 213.0,
+          "moving_time": 9255.0
+        },
+        "2026-11-11": {
+          "activity_ids": [
+            "481686410596745518"
+          ],
+          "count": 1,
+          "distance": 33651.45,
+          "elevation_gain": 60.0,
+          "moving_time": 4494.0
+        },
+        "2026-11-13": {
+          "activity_ids": [
+            "481727265936277910"
+          ],
+          "count": 1,
+          "distance": 32158.18,
+          "elevation_gain": 104.0,
+          "moving_time": 4131.0
+        },
+        "2026-11-14": {
+          "activity_ids": [
+            "481753958352715778"
+          ],
+          "count": 1,
+          "distance": 32229.86,
+          "elevation_gain": 83.0,
+          "moving_time": 4194.0
+        },
+        "2026-11-20": {
+          "activity_ids": [
+            "481893800067760229"
+          ],
+          "count": 1,
+          "distance": 16083.64,
+          "elevation_gain": 26.0,
+          "moving_time": 2805.0
+        },
+        "2026-11-23": {
+          "activity_ids": [
+            "481964348126823103"
+          ],
+          "count": 1,
+          "distance": 10111.14,
+          "elevation_gain": 47.0,
+          "moving_time": 5476.0
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "482032064734986744"
+          ],
+          "count": 1,
+          "distance": 17065.38,
+          "elevation_gain": 19.0,
+          "moving_time": 2176.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "482051685481480693"
+          ],
+          "count": 1,
+          "distance": 26473.29,
+          "elevation_gain": 73.0,
+          "moving_time": 3496.0
         }
       },
       "RockClimbing": {
@@ -57790,6 +58411,42 @@
           "distance": 8112.52,
           "elevation_gain": 9.0,
           "moving_time": 2888.0
+        },
+        "2026-11-04": {
+          "activity_ids": [
+            "481518040092016746"
+          ],
+          "count": 1,
+          "distance": 9391.8,
+          "elevation_gain": 33.0,
+          "moving_time": 3216.0
+        },
+        "2026-11-06": {
+          "activity_ids": [
+            "481564482112356355"
+          ],
+          "count": 1,
+          "distance": 11344.02,
+          "elevation_gain": 8.0,
+          "moving_time": 3604.0
+        },
+        "2026-11-08": {
+          "activity_ids": [
+            "481616112451092682"
+          ],
+          "count": 1,
+          "distance": 8114.98,
+          "elevation_gain": 16.0,
+          "moving_time": 2743.0
+        },
+        "2026-11-09": {
+          "activity_ids": [
+            "481630292015087621"
+          ],
+          "count": 1,
+          "distance": 8142.49,
+          "elevation_gain": 27.0,
+          "moving_time": 2771.0
         }
       },
       "Swim": {
@@ -57947,10 +58604,31 @@
           "elevation_gain": 0.0,
           "moving_time": 1458.0
         }
+      },
+      "Yoga": {
+        "2026-11-25": {
+          "activity_ids": [
+            "482007634961006592",
+            "482013243645132899"
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2127.0
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "482036884493598921"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1282.0
+        }
       }
     }
   },
-  "generated_at": "2026-11-02T09:09:32.704667+00:00",
+  "generated_at": "2026-11-28T18:14:45.785326+00:00",
   "other_bucket": "OtherSports",
   "repo": "legzo/git-sweaty",
   "source": "coros",
@@ -57994,6 +58672,10 @@
     "Workout": {
       "accent": "#ff8a5b",
       "label": "Other Workout"
+    },
+    "Yoga": {
+      "accent": "#f15bb5",
+      "label": "Yoga"
     }
   },
   "types": [
@@ -58006,6 +58688,7 @@
     "Walk",
     "WeightTraining",
     "Workout",
+    "Yoga",
     "Unknown"
   ],
   "units": {
