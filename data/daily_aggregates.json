@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:14:45.761414+00:00",
+  "generated_at": "2026-12-02T05:17:31.221978+00:00",
   "years": {
     "2012": {
       "Ride": {
@@ -16267,6 +16267,15 @@
           "distance": 3075.73,
           "elevation_gain": 17.0,
           "moving_time": 2161.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "482097171601063938"
+          ],
+          "count": 1,
+          "distance": 4000.14,
+          "elevation_gain": 11.0,
+          "moving_time": 2935.0
         }
       },
       "Ride": {
@@ -19222,6 +19231,15 @@
           "distance": 8142.49,
           "elevation_gain": 27.0,
           "moving_time": 2771.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "482147260583412012"
+          ],
+          "count": 1,
+          "distance": 6152.11,
+          "elevation_gain": 19.0,
+          "moving_time": 3249.0
         }
       },
       "Swim": {
@@ -19233,6 +19251,15 @@
           "distance": 375.0,
           "elevation_gain": 0.0,
           "moving_time": 433.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "482149187681550436"
+          ],
+          "count": 1,
+          "distance": 1075.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2009.0
         }
       },
       "TrailRun": {
@@ -19338,6 +19365,36 @@
           "distance": 1443.0,
           "elevation_gain": 9.0,
           "moving_time": 2544.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "482102043973026093"
+          ],
+          "count": 1,
+          "distance": 3100.19,
+          "elevation_gain": 0.0,
+          "moving_time": 2958.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "482117238225142160",
+            "482123768722915728"
+          ],
+          "count": 2,
+          "distance": 8233.25,
+          "elevation_gain": 25.0,
+          "moving_time": 5899.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "482140339518341322",
+            "482147807124291885",
+            "482148886771695616"
+          ],
+          "count": 3,
+          "distance": 6000.33,
+          "elevation_gain": 19.0,
+          "moving_time": 5122.0
         }
       },
       "WeightTraining": {
@@ -19399,6 +19456,33 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1282.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "482083770497794349"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2456.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "482107607834722603"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2227.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "482129963407933640"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1970.0
         }
       }
     }
